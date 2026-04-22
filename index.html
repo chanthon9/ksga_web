@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KSGA – Korea Software Global Academy</title>
+
+  <!-- Google Fonts: Inter for body text, Playfair Display for headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+    HEADER / NAVIGATION
+    A sticky top bar with the KSGA brand mark on the left and
+    navigation links on the right. On smaller screens the links
+    collapse into a hamburger menu.
+  ============================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+
+      <!-- Brand / Logo -->
+      <a href="#" class="brand">
+        <span class="brand-icon">K</span>
+        <span class="brand-text">KSGA<span class="brand-sub">Korea Software Global Academy</span></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#history"    class="nav-link">About</a></li>
+          <li><a href="#activities" class="nav-link">Activities</a></li>
+          <li><a href="#sponsors"   class="nav-link">Sponsors</a></li>
+          <li><a href="#contact"    class="nav-link nav-cta">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger toggle (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#history"    class="nav-link" data-close>About</a></li>
+        <li><a href="#activities" class="nav-link" data-close>Activities</a></li>
+        <li><a href="#sponsors"   class="nav-link" data-close>Sponsors</a></li>
+        <li><a href="#contact"    class="nav-link nav-cta" data-close>Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+    HERO SECTION
+    Full-viewport-height banner with a blue-gradient overlay that
+    mimics the group-photo hero in the design. The tagline fades
+    in on page load.
+  ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-grid-dots"></div>
+
+    <div class="container hero-content fade-in">
+      <span class="hero-eyebrow">Cambodia · Software Excellence</span>
+      <h1 class="hero-title">The Best Global Training<br>Center in Cambodia</h1>
+      <p class="hero-sub">
+        We partner with leading Korean tech companies to transform passionate learners
+        into world-class software engineers.
+      </p>
+      <div class="hero-actions">
+        <a href="#history"    class="btn btn-primary">Our Story</a>
+        <a href="#activities" class="btn btn-ghost">See Activities</a>
+      </div>
+    </div>
+
+    <!-- Decorative wave divider at the bottom -->
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#f8f9fc"/>
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+    HISTORY / ABOUT SECTION
+    A two-column storytelling area: large pull-quote on the left,
+    narrative text on the right. Reveals on scroll.
+  ============================================================ -->
+  <section class="section history-section" id="history">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="section-tag">Our History</span>
+        <h2 class="section-title">Building Cambodia's<br>Tech Future Since 2018</h2>
+      </div>
+
+      <div class="history-grid">
+
+        <!-- Left: stat highlights -->
+        <div class="history-stats reveal">
+          <div class="stat-card">
+            <span class="stat-number">500<span class="stat-plus">+</span></span>
+            <span class="stat-label">Graduates</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">30<span class="stat-plus">+</span></span>
+            <span class="stat-label">Industry Partners</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">95<span class="stat-plus">%</span></span>
+            <span class="stat-label">Employment Rate</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">6</span>
+            <span class="stat-label">Years of Excellence</span>
+          </div>
+        </div>
+
+        <!-- Right: narrative text -->
+        <div class="history-text reveal">
+          <p>
+            Korea Software Global Academy (KSGA) was established through a partnership between
+            the Cambodian government and leading Korean IT companies with a single goal: to create
+            world-class software engineers capable of competing in the global market.
+          </p>
+          <p>
+            From our first cohort of 40 students in 2018, we have grown into Cambodia's most
+            recognised software training institution, producing graduates who now work at
+            top companies across Southeast Asia, South Korea, and beyond.
+          </p>
+          <p>
+            Our curriculum — co-designed with industry professionals — covers full-stack
+            development, cloud architecture, AI/ML fundamentals, and agile engineering practices.
+            Every course is taught in a real project environment so students graduate with a
+            portfolio, not just a certificate.
+          </p>
+          <a href="#activities" class="btn btn-outline">Explore Our Programs</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+    RECENT ANNOUNCEMENTS BANNER
+    A slim highlight strip (dark background) linking to the latest
+    news items. Keeps the layout lightweight — just text cards.
+  ============================================================ -->
+  <section class="announcements-section" id="announcements">
+    <div class="container">
+      <h3 class="announce-heading reveal">Recent Announcements</h3>
+      <div class="announce-grid">
+
+        <article class="announce-card reveal">
+          <span class="announce-date">April 15, 2026</span>
+          <h4 class="announce-title">Spring 2026 Enrollment Now Open</h4>
+          <p class="announce-body">Applications for the June intake are now being accepted. Limited seats available across all tracks.</p>
+          <a href="#" class="announce-link">Read more →</a>
+        </article>
+
+        <article class="announce-card reveal">
+          <span class="announce-date">March 28, 2026</span>
+          <h4 class="announce-title">KSGA Graduates Win National Hackathon</h4>
+          <p class="announce-body">A team of four KSGA alumni claimed first place at the Cambodia Digital Innovation Challenge 2026.</p>
+          <a href="#" class="announce-link">Read more →</a>
+        </article>
+
+        <article class="announce-card reveal">
+          <span class="announce-date">March 10, 2026</span>
+          <h4 class="announce-title">New Partnership with Webcash Corporation</h4>
+          <p class="announce-body">We are proud to welcome Webcash as a founding sponsor, expanding our FinTech curriculum for 2026.</p>
+          <a href="#" class="announce-link">Read more →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+    MONTHLY ACTIVITIES SECTION
+    A responsive card grid — each card represents a monthly event
+    or program. Cards lift on hover and reveal on scroll.
+  ============================================================ -->
+  <section class="section activities-section" id="activities">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="section-tag">Monthly Activities</span>
+        <h2 class="section-title">What We've Been Up To</h2>
+        <p class="section-desc">
+          From workshops and hackathons to company visits and graduation ceremonies —
+          every month is packed with opportunities to learn and grow.
+        </p>
+      </div>
+
+      <div class="activities-grid">
+
+        <!-- Activity Card 1 -->
+        <article class="activity-card reveal">
+          <div class="activity-thumb activity-thumb--blue">
+            <span class="activity-month">JAN</span>
+            <div class="activity-icon">💻</div>
+          </div>
+          <div class="activity-body">
+            <span class="activity-tag">Workshop</span>
+            <h4 class="activity-title">Full-Stack Bootcamp Kick-off</h4>
+            <p class="activity-desc">
+              New cohort orientation and hands-on intro to modern web stacks with React and Node.js.
+            </p>
+          </div>
+        </article>
+
+        <!-- Activity Card 2 -->
+        <article class="activity-card reveal">
+          <div class="activity-thumb activity-thumb--navy">
+            <span class="activity-month">FEB</span>
+            <div class="activity-icon">🏆</div>
+          </div>
+          <div class="activity-body">
+            <span class="activity-tag">Competition</span>
+            <h4 class="activity-title">Internal Hackathon 2026</h4>
+            <p class="activity-desc">
+              48-hour product sprint where teams pitched solutions to real Cambodian business problems.
+            </p>
+          </div>
+        </article>
+
+        <!-- Activity Card 3 -->
+        <article class="activity-card reveal">
+          <div class="activity-thumb activity-thumb--teal">
+            <span class="activity-month">MAR</span>
+            <div class="activity-icon">🏢</div>
+          </div>
+          <div class="activity-body">
+            <span class="activity-tag">Industry Visit</span>
+            <h4 class="activity-title">Coocon HQ Company Tour</h4>
+            <p class="activity-desc">
+              Students visited Coocon's Seoul headquarters to learn about enterprise software development workflows.
+            </p>
+          </div>
+        </article>
+
+        <!-- Activity Card 4 -->
+        <article class="activity-card reveal">
+          <div class="activity-thumb activity-thumb--orange">
+            <span class="activity-month">APR</span>
+            <div class="activity-icon">🎓</div>
+          </div>
+          <div class="activity-body">
+            <span class="activity-tag">Graduation</span>
+            <h4 class="activity-title">Spring Graduation Ceremony</h4>
+            <p class="activity-desc">
+              Celebrating 85 graduates from Batch 12, many of whom already have signed job offers.
+            </p>
+          </div>
+        </article>
+
+        <!-- Activity Card 5 -->
+        <article class="activity-card reveal">
+          <div class="activity-thumb activity-thumb--purple">
+            <span class="activity-month">MAY</span>
+            <div class="activity-icon">☁️</div>
+          </div>
+          <div class="activity-body">
+            <span class="activity-tag">Seminar</span>
+            <h4 class="activity-title">Cloud & DevOps Masterclass</h4>
+            <p class="activity-desc">
+              Two-day intensive with AWS-certified engineers covering CI/CD pipelines and containerisation.
+            </p>
+          </div>
+        </article>
+
+        <!-- Activity Card 6 -->
+        <article class="activity-card reveal">
+          <div class="activity-thumb activity-thumb--green">
+            <span class="activity-month">JUN</span>
+            <div class="activity-icon">🤝</div>
+          </div>
+          <div class="activity-body">
+            <span class="activity-tag">Job Fair</span>
+            <h4 class="activity-title">KSGA Tech Career Expo</h4>
+            <p class="activity-desc">
+              20+ hiring companies met with graduating students for on-the-spot interviews and network building.
+            </p>
+          </div>
+        </article>
+
+      </div><!-- /.activities-grid -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+    MAIN SPONSORS SECTION
+    Feature the three sponsor logos (Coocon, Bizplay, Webcash)
+    in a centered, card-based layout with a subtle hover lift.
+  ============================================================ -->
+  <section class="section sponsors-section" id="sponsors">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="section-tag">Our Main Sponsors</span>
+        <h2 class="section-title">Powered by Industry Leaders</h2>
+        <p class="section-desc">
+          These Korean technology companies invest in KSGA's mission to connect Cambodian
+          talent with global opportunities.
+        </p>
+      </div>
+
+      <div class="sponsors-grid">
+
+        <div class="sponsor-card reveal">
+          <img src="asset/webcash.webp" alt="Webcash Corporation logo" class="sponsor-logo" />
+          <p class="sponsor-name">Webcash</p>
+          <p class="sponsor-desc">Integrated corporate financial software provider</p>
+        </div>
+
+        <div class="sponsor-card reveal sponsor-card--featured">
+          <img src="asset/bizpay_logo.png" alt="Bizplay logo" class="sponsor-logo" />
+          <p class="sponsor-name">Bizplay</p>
+          <p class="sponsor-desc">Enterprise expense management & FinTech solutions</p>
+        </div>
+
+        <div class="sponsor-card reveal">
+          <img src="asset/coocon.logo.png" alt="Coocon Corporation logo" class="sponsor-logo" />
+          <p class="sponsor-name">Coocon</p>
+          <p class="sponsor-desc">Korea's leading financial data & verification platform</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ============================================================
+    CONTACT SECTION
+  ============================================================ -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="section-tag">Contact Us</span>
+        <h2 class="section-title">Get in Touch</h2>
+      </div>
+
+      <div class="contact-cards reveal">
+
+        <div class="contact-card">
+          <div class="contact-icon">✉️</div>
+          <span class="contact-label">Email</span>
+          <a href="mailto:test@gmail.com" class="contact-value">test@gmail.com</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <span class="contact-label">Tel</span>
+          <a href="tel:01012345678" class="contact-value">010-1234-5678</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <span class="contact-label">Address</span>
+          <span class="contact-value">Seoul</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+    FOOTER
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon">K</span>
+        <span>KSGA &mdash; Korea Software Global Academy</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 KSGA. All rights reserved. Phnom Penh, Cambodia.</p>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
